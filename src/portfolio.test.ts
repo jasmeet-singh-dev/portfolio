@@ -14,12 +14,13 @@ describe("project data", () => {
     expect(parseRoute(`#/projects/${p.slug}`)).toEqual({ page: "project", slug: p.slug });
     expect(p.repos.length).toBeGreaterThan(0);
     if (p.cover) expect(existsSync(`public/${p.cover.src}`)).toBe(true);
-    if (p.stage === "remade") expect(p.results.length).toBeGreaterThan(0);
-    if (p.stage !== "planned") {
+    if (p.demo) {
       expect(p.demo).toMatch(/^https:\/\//);
       expect(p.cover).toBeDefined();
+      expect(p.website?.length).toBeGreaterThan(0);
+    } else {
+      expect(p.website).toBeUndefined();
     }
-    if (p.stage === "planned") expect(p.results).toEqual([]);
   });
 });
 

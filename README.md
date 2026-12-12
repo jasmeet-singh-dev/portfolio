@@ -22,8 +22,8 @@ folder, `node scripts/hero.mjs` updates its numbers.
 - `src/data/profile.ts`: name, introduction and links. A link without a value is not shown. `cv` is a file in `public/`.
 - `src/data/projects.ts`: the projects, in the order of the page. Cover images are in `public/projects/<name>/`.
   - `next` is shown as planned work. Move an item to `features` only when it exists in the repository.
-  - A project marked `remade` needs a live website in `demo`, a cover, and measured before and after `results`; the tests
-    check this. Set `demo` only while the website works.
+  - A project with a live website in `demo` also needs a cover and a `website` text that says what happens there; the
+    tests check this. Set `demo` only while the website works.
 
 ## Publishing
 

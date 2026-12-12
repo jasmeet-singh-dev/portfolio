@@ -11,7 +11,10 @@ export const projects: Project[] = [
     demo: "https://jasmeet-singh-dev.github.io/Crypto_Tracker/",
     repos: ["Crypto_Tracker"],
     summary: "Prices, comparisons and machine learning price ranges for the 100 largest cryptocurrencies.",
-    highlight: "80.6% of real prices fell inside the 80% range, on dates the model had not seen",
+    website: [
+      "You see current prices, refreshed every five minutes, and click a coin to follow its history.",
+      "The history goes from the past day to the past year, and you can put up to four coins side by side. For 22 coins, the website also shows how far the price may move in the next 7 days, next to a year of earlier forecasts and what really happened.",
+    ],
     features: [
       "Coin table with search, sorting and a saved watchlist",
       "Price history from 24 hours to 1 year, in more than 100 currencies",
@@ -31,17 +34,10 @@ export const projects: Project[] = [
       "FastAPI",
       "Docker",
     ],
-    stage: "remade",
     cover: {
       src: "projects/crypto-tracker/cover.png",
       alt: "Crypto Tracker welcome page with a year of past Bitcoin forecasts",
     },
-    results: [
-      { name: "Clean install", before: "Failed", after: "Works" },
-      { name: "Automated tests", before: "1", after: "97" },
-      { name: "Known vulnerabilities in app dependencies", before: "110", after: "0" },
-    ],
-    next: [],
   },
   {
     slug: "flight-prices",
@@ -50,7 +46,10 @@ export const projects: Project[] = [
     demo: "https://jasmeet-singh-dev.github.io/Flight_Price_Predictor/",
     repos: ["Flight_Price_Predictor", "Python_Project_DA"],
     summary: "A dashboard of likely fares in Europe and the United States, and what happens to them if you wait.",
-    highlight: "Built on 20.4 million price checks; the range held 83% of one million later prices",
+    website: [
+      "You choose a route and a travel date, and see the likely fare of each airline.",
+      "A curve shows how the fare usually changes until departure, and the page explains what makes it cheaper or dearer. Enter the price you see today, and the website tells you how often such a fare was higher or lower a week later. The fares are estimates from past prices, not offers for sale.",
+    ],
     features: [
       "Dashboard for 983 routes: likely fare, range, and price curve until departure",
       "Analysis of 2 million flights, each compared with itself as departure comes closer",
@@ -60,18 +59,10 @@ export const projects: Project[] = [
       "API with the same estimates, and a notebook with the limits of each answer",
     ],
     stack: ["Python", "pandas", "scikit-learn", "Jupyter", "FastAPI", "React", "TypeScript", "three.js", "Docker"],
-    stage: "remade",
     cover: {
       src: "projects/flight/cover.png",
       alt: "Dashboard with the likely fare of each airline and the price curve until departure",
     },
-    results: [
-      { name: "Prices analysed", before: "10,683 from 2019", after: "20.4 million from 2025 and 2026" },
-      { name: "Output", before: "Charts in a notebook", after: "Dashboard and API" },
-      { name: "Typical error on later prices", before: "No model", after: "20.7%" },
-      { name: "Automated tests", before: "0", after: "83" },
-    ],
-    next: [],
   },
   {
     slug: "airbnb-prices",
@@ -85,9 +76,7 @@ export const projects: Project[] = [
       "Includes a Power BI report",
     ],
     stack: ["Python", "pandas", "seaborn", "Power BI"],
-    stage: "planned",
     cover: { src: "projects/airbnb/cover.png", alt: "Box plot of Airbnb price by room type", chart: true },
-    results: [],
     next: ["Price range model, tested on hosts it has not seen", "Error report by country and room type"],
   },
   {
@@ -99,9 +88,7 @@ export const projects: Project[] = [
     features: ["Instant, scheduled and personal rooms", "Sign-in with Clerk", "Calls and recordings with Stream"],
     stack: ["Next.js", "TypeScript", "Clerk", "Stream", "Tailwind CSS"],
     origin: "Started from the JavaScript Mastery Zoom clone tutorial.",
-    stage: "planned",
     cover: { src: "projects/video-conferencing/cover.webp", alt: "Meeting app home page with meeting actions" },
-    results: [],
     next: ["Upgrade the framework and sign-in library", "Meeting notes with a transcript summary"],
   },
   {
@@ -112,8 +99,6 @@ export const projects: Project[] = [
     summary: "Business questions answered in SQL for a sneaker store and a video rental chain.",
     features: ["Sales, customer, product and supplier analysis", "Film inventory and customer engagement analysis"],
     stack: ["MySQL", "SQL"],
-    stage: "planned",
-    results: [],
     next: ["One project with a Docker database", "Cohort, retention and RFM analysis", "Queries tested in CI"],
   },
   {
@@ -124,8 +109,6 @@ export const projects: Project[] = [
     summary: "A small REST API over a SQL Server customer database.",
     features: ["Endpoints to list, search and add customers"],
     stack: ["C#", "ASP.NET Core", "SQL Server"],
-    stage: "planned",
-    results: [],
     next: ["Move to a supported .NET version", "Integration tests and Docker"],
   },
 ];

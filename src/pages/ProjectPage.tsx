@@ -31,7 +31,16 @@ export function ProjectPage({ project: p }: { project: Project }) {
       </p>
       {p.cover && <img className={p.cover.chart ? "cover chart" : "cover"} src={p.cover.src} alt={p.cover.alt} />}
 
-      <h2>What it does</h2>
+      {p.website && (
+        <>
+          <h2>What happens on the website</h2>
+          {p.website.map((text) => (
+            <p key={text}>{text}</p>
+          ))}
+        </>
+      )}
+
+      <h2>{p.website ? "Features" : "What it does"}</h2>
       <ul>
         {p.features.map((f) => (
           <li key={f}>{f}</li>
@@ -39,31 +48,7 @@ export function ProjectPage({ project: p }: { project: Project }) {
       </ul>
       {p.origin && <p>{p.origin}</p>}
 
-      {p.results.length > 0 && (
-        <>
-          <h2>Results of the remake</h2>
-          <table>
-            <thead>
-              <tr>
-                <th scope="col">Measure</th>
-                <th scope="col">Before</th>
-                <th scope="col">After</th>
-              </tr>
-            </thead>
-            <tbody>
-              {p.results.map((r) => (
-                <tr key={r.name}>
-                  <th scope="row">{r.name}</th>
-                  <td>{r.before}</td>
-                  <td>{r.after}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </>
-      )}
-
-      {p.next.length > 0 && (
+      {p.next && (
         <>
           <h2>Planned, not built yet</h2>
           <ul>

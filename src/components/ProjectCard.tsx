@@ -19,7 +19,7 @@ export function ProjectCard({ project: p }: { project: Project }) {
         <a href={details}>{p.title}</a>
       </h3>
       <p>{p.summary}</p>
-      {p.highlight && <p className="highlight">{p.highlight}</p>}
+      {p.website && <p>{p.website[0]}</p>}
       <ul className="chips" aria-label="Built with">
         {p.stack.slice(0, 3).map((s) => (
           <Tool key={s} name={s} />

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+coverage/
+.env*
+!.env.example
+
+# Private: plans, notes and backups
+PLAN*.md
+AUDIT*.md
+TODO*.md
+NOTES*.md
+/private/
+*.bundle
